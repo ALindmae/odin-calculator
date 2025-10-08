@@ -35,7 +35,7 @@ function operate(operator, number1, number2) {
 let clearButton = document.querySelector("#button-clear");
 clearButton.onclick = () => {
     let display = document.querySelector('.display');
-    display.textContent ="";
+    display.textContent = "0";
     number1 = "";
     number2 = "";
     operator = "";
@@ -92,10 +92,10 @@ function displayDigits () {
                 result = operate(operator, Number(number1), Number(number2));
                 result = Math.round(result * 1000) / 1000;
                 display.textContent = result;
-                number1 = "";
+                number1 = result;
                 number2 = "";
                 operator = "";
-                lastInputType = "";
+                lastInputType = "number";
             }
             else {
                 number1 = operate(operator, Number(number1), Number(number2));
