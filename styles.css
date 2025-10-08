@@ -1,0 +1,45 @@
+.calculator-container {
+    width:250px;
+    height:auto;
+    background-color:gray;
+    border-radius:5%;
+    padding: 7px;
+}
+
+.display {
+  word-break: break-all;
+}
+
+.display-container {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    height: auto;
+    width: 100%;
+    flex-wrap: wrap;
+    font-size: 40px;
+    color: white;
+    margin: 10px 2px;
+}
+
+button {
+    margin: 2px;
+    border: unset;
+    box-sizing: border-box;
+    height:55px;
+    width:55px;
+    border-radius: 50%;
+}
+
+#button-clear {
+    background-color: rgb(241, 133, 0);
+}
+
+
+.operator {
+    background-color: rgb(241, 133, 0);
+}
+
+#assignment {
+    background-color: orange;
+}
